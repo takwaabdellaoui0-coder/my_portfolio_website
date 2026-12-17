@@ -1,6 +1,6 @@
 # Bienvenue sur mon portfolio 👋
 
-Salut, je suis **Ton Nom**, [ton métier, ex. développeur web / designer / étudiant].
+Salut, je suis **Takwa Abdellaoui**, [ton métier, ex. développeur web / designer / étudiant].
 
 Voilà mon portfolio : j'y présente mes projets, mes compétences et mon parcours.
 
@@ -8,7 +8,7 @@ Voilà mon portfolio : j'y présente mes projets, mes compétences et mon parcou
 
 ## Contact
 
-- Email : ton.email@exemple.com
-- LinkedIn : [mon profil](https://linkedin.com/in/ton-profil)
+- Email : takwaabdellaoui0@gmail.com
+- LinkedIn : [[mon profil](https://linkedin.com/in/ton-profil)](https://www.linkedin.com/in/takwa-abdellaoui0/)
 
 Merci de ta visite !
