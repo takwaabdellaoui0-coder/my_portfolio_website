@@ -9,6 +9,6 @@ Voilà mon portfolio : j'y présente mes projets, mes compétences et mon parcou
 ## Contact
 
 - Email : takwaabdellaoui0@gmail.com
-- LinkedIn : [[mon profil](https://linkedin.com/in/ton-profil)](https://www.linkedin.com/in/takwa-abdellaoui0/)
+- LinkedIn : [(https://linkedin.com/in/ton-profil)](https://www.linkedin.com/in/takwa-abdellaoui0/)
 
 Merci de ta visite !
